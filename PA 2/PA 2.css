@@ -1,0 +1,109 @@
+/* Universal CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Header */
+header {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Main Grid Container */
+.book-container {
+    display: grid;
+
+    /* 3 Columns for large screens */
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+    padding: 30px;
+}
+
+/* Book Card */
+.book-card {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Book Image */
+.book-card img {
+    width: 140px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.book-card h2 {
+    color: #243b55;
+    margin-bottom: 10px;
+}
+
+.book-card p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Button */
+button {
+    background-color: #243b55;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e67e22;
+}
+
+/* Medium Screen: 601px to 992px */
+@media screen and (max-width: 992px) {
+
+    .book-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        background-color: #e67e22;
+    }
+}
+
+/* Small Screen: 600px and below */
+@media screen and (max-width: 600px) {
+
+    .book-container {
+        grid-template-columns: repeat(1, 1fr);
+        padding: 15px;
+    }
+
+    header {
+        background-color: #27ae60;
+    }
+}
